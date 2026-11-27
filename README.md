@@ -4,7 +4,7 @@
 ### train
 1. Clone the repo.;
 ```
-git clone https://github.com/langxiaohan1023/ema.git
+git clone https://github.com/langxiaohan1023/ena.git
 ```
 2. Put the data in './ema/data';
 
